@@ -1,0 +1,6 @@
+{
+  "name": "Garimpo Oficina Mecânica",
+  "description": "Garimpo Oficina Mecânica — Desde 1994 oferecendo mecânica geral, manutenção preventiva, corretiva e diagnóstico automotivo com scanner e osciloscópio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
